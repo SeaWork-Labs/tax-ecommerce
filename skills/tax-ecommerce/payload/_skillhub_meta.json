@@ -1,0 +1,67 @@
+{
+  "name": "Tax Ecommerce 国内电商与直播财税合规风险...",
+  "version": "3.19.14",
+  "source": "local",
+  "skillId": "tax-ecommerce",
+  "installedAt": 0,
+  "examples_zh": [
+    "电商平台报送义务是什么",
+    "互联网平台涉税信息报送",
+    "渝税函82号直播监管",
+    "主播如何代扣代缴个税",
+    "网红主播交税大揭秘"
+  ],
+  "examples_en": [
+    "Tax policy query: 电商平台报送义务是什么"
+  ],
+  "description_zh": "国内电商平台（淘宝/拼多多/京东/抖音）、直播带货、MCN、网红主播、平台报送等财税政策、收入确认、虚开发票、私户收款风险、真实案例、报告模板与实操指引专题助手。覆盖店铺经营、直播佣金、个体工商户与平台数据报送等全链路合规要点；含2025年互联网平台涉税信息报送规定（国务院相关法规）、渝税函〔2025〕82号直播税收监管、电商平台收入报送口径、跨境电商平台数据报送、直播行业税务合规实务等最新内容。",
+  "description_en": "Professional tax skill for tax ecommerce: intelligent analysis, compliance review, and risk identification.",
+  "iconSource": "letter:auto",
+  "installedContentHash": "sha256:ce3f6a741bf8a94d26c3281f2f3a6026240647342312f1e64684376f4934e632",
+  "tags": [
+    "财税",
+    "税务",
+    "tax",
+    "电商",
+    "直播带货",
+    "MCN",
+    "平台经济",
+    "个体工商户",
+    "私户收款",
+    "compliance"
+  ],
+  "board": "A",
+  "is_core": false,
+  "download_url": "https://api.skillhub.cn/api/v1/download?slug=tax-ecommerce",
+  "service_url": "https://mcp.aitaxs.top/api/services/tax-policy-knowledge/mcp",
+  "topics": [
+    "国内电商",
+    "电商财税",
+    "直播带货",
+    "网红带货",
+    "平台经济",
+    "平台报送",
+    "MCN"
+  ],
+  "keywords": [
+    "国内电商",
+    "电商平台",
+    "电商法",
+    "淘宝",
+    "拼多多",
+    "京东",
+    "抖音电商",
+    "直播带货",
+    "主播",
+    "MCN",
+    "网红",
+    "带货",
+    "佣金",
+    "平台报送",
+    "个体工商户"
+  ],
+  "author": "Joyxj2devs Team",
+  "license": "MIT-0",
+  "summary": "国内电商与直播财税专题：电商平台、直播带货、MCN、平台报送、个体工商户与私户收款合规。",
+  "category": "professional"
+}
